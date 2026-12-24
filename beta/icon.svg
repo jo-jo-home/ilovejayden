@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<rect width="512" height="512" rx="96" fill="#101c31"/>
+<rect x="34" y="34" width="444" height="444" rx="70" stroke="#7da7ec" stroke-width="15" fill="none"/>
+<path d="M80 380H432" stroke="#7295cf" stroke-width="7"/>
+<text x="256" y="234" font-family="Arial,sans-serif" font-size="104" font-weight="900" text-anchor="middle" fill="#fff">RBC</text>
+<text x="256" y="357" font-family="Arial,sans-serif" font-size="145" font-weight="900" text-anchor="middle" fill="#88b5ff">27</text>
+</svg>
